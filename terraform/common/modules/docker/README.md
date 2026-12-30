@@ -45,7 +45,7 @@ No modules.
 | <a name="input_app_image_name"></a> [app\_image\_name](#input\_app\_image\_name) | The name of the application image to build. If it is empty, the application image will not be built. | `string` | `""` | no |
 | <a name="input_base_image_name"></a> [base\_image\_name](#input\_base\_image\_name) | The name of the base image to use. If it is empty, the base image will not be pulled. | `string` | `""` | no |
 | <a name="input_do_build_app_image"></a> [do\_build\_app\_image](#input\_do\_build\_app\_image) | Whether to build the application image. | `bool` | `true` | no |
-| <a name="input_do_force_remove_images"></a> [do\_force\_remove\_images](#input\_do\_force\_remove\_images) | Whether to force remove images when the Terrafrom resources are destroyed. | `bool` | `false` | no |
+| <a name="input_do_force_remove_images"></a> [do\_force\_remove\_images](#input\_do\_force\_remove\_images) | Whether to force remove images when the Terraform resources are destroyed. | `bool` | `false` | no |
 | <a name="input_do_keep_images_locally"></a> [do\_keep\_images\_locally](#input\_do\_keep\_images\_locally) | Whether to keep images locally after destroy operation. | `bool` | `true` | no |
 | <a name="input_do_keep_images_remotely"></a> [do\_keep\_images\_remotely](#input\_do\_keep\_images\_remotely) | Whether to keep images remotely after destroy operation. | `bool` | `true` | no |
 | <a name="input_do_pull_base_image"></a> [do\_pull\_base\_image](#input\_do\_pull\_base\_image) | Whether to pull the base image. | `bool` | `true` | no |

@@ -23,7 +23,7 @@ variable "do_push_app_image" {
 }
 
 variable "do_force_remove_images" {
-  description = "Whether to force remove images when the Terrafrom resources are destroyed."
+  description = "Whether to force remove images when the Terraform resources are destroyed."
   type        = bool
   default     = false
 }

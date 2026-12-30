@@ -212,7 +212,7 @@ The directory structure is organized to support deploying the extension app to d
 
 ### What if I use a non-standard Docker daemon socket (Moby, Podman, etc.)?
 
-You can configure Terraform to use a non-standard Docker daemon socket by setting the `DOCKER_HOST` environment variable or by assigning the `docker_host` Terrafrom variable. For example, if you are using Podman, you can set the `DOCKER_HOST` to point to the Podman socket:
+You can configure Terraform to use a non-standard Docker daemon socket by setting the `DOCKER_HOST` environment variable or by assigning the `docker_host` Terraform variable. For example, if you are using Podman, you can set the `DOCKER_HOST` to point to the Podman socket:
 
 ```sh
 export DOCKER_HOST=unix:///run/user/$UID/podman/podman.sock

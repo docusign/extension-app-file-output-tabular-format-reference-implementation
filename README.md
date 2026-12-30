@@ -1,7 +1,7 @@
 # File Output Tabular Format Extension App Reference Implementation
 ## Introduction
 
-This reference implementation for an extension app that handles tabular data operations, focusing specifically on file-based input/output operations.
+This is a reference implementation for an extension app that handles tabular data operations, focusing specifically on file-based input/output operations.
 
 ## Setup instructions
 ### 1. Clone the repository
@@ -53,7 +53,7 @@ This will start a production build on the port in the `production.env` file (por
 ## Setting up ngrok
 ### 1. [Install and configure ngrok for your machine.](https://ngrok.com/docs/getting-started/)
 ### 2. Start ngrok
-Run the following command to create a public accessible tunnel to your localhost:
+Run the following command to create a publicly accessible tunnel to your localhost:
 
 ```bash
 ngrok http <PORT>
